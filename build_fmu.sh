@@ -13,7 +13,7 @@ mkdir -p "${FMU_DIR}/binaries/win64"
 
 echo "Copying files..."
 
-cp ./target/x86_64-pc-windows-gnu/release/${PKG_NAME}.dll "${FMU_DIR}/binaries/win64/"
+cp "./target/x86_64-pc-windows-gnu/release/${PKG_NAME}.dll" "${FMU_DIR}/binaries/win64/"
 cp ./modelDescription.xml "${FMU_DIR}/"
 
 echo "Packaging into fmu..."
